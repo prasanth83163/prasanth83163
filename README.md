@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi there, I'm Prasanth! 👋
 
-<!--
-**prasanth83163/prasanth83163** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Computer Science & Design Student
 
-Here are some ideas to get you started:
+I'm a passionate student who enjoys exploring new technologies, learning programming, and building projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning and improving my development skills.
+- 💻 Exploring Java, JavaScript, TypeScript and SQL.
+- 🚀 Building small projects to gain practical experience.
+- 🎯 Interested in software development and problem-solving.
+- 📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/prasanth-mohanraja-2839b3327/).
+
+### 🛠️ Technologies & Tools
+
+- **Languages:** Java, JavaScript, TypeScript, SQL
+- **Frontend:** HTML, CSS, React, Next.js
+- **Tools:** Git, GitHub, VS Code
+
+### 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/prasanth-mohanraja-2839b3327/)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/prasanth83163)
+
+---
+
+⭐ Thanks for visiting my profile!
